@@ -39,6 +39,13 @@ for col, member in zip(cols, members):
     with col:
         st.markdown(f"**{member[0]}**")
         st.caption(member[1])
+
+cols = st.columns(4)
+
+for col, member in zip(cols, members):
+    with col:
+        st.markdown(f"**{member[0]}**")
+        st.caption(member[1])
 cols = st.columns(4)
 
 for col, member in zip(cols, members):
