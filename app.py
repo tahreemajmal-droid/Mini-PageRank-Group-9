@@ -26,12 +26,19 @@ eigenvalues and linear algebra are used to rank web pages.
 st.divider()
 st.header("Project Team")
 
-st.write("**Group Members:**")
-st.write("1. Tahreem Ajmal — BSSE-GIU-SP26-021")
-st.write("2. Ans Farooq — BSSE-GIU-SP26-006")
-st.write("3. Muhammad Zain Abbas — BSSE-GIU-SP26-014")
-st.write("4. Wajid Hussain — BSSE-GIU-SP26-022")
+members = [
+    ("Tahreem Ajmal", "BSSE-GIU-SP26-021"),
+    ("Ans Farooq", "BSSE-GIU-SP26-006"),
+    ("Muhammad Zain Abbas", "BSSE-GIU-SP26-014"),
+    ("Wajid Hussain", "BSSE-GIU-SP26-022")
+]
 
+cols = st.columns(4)
+
+for col, member in zip(cols, members):
+    with col:
+        st.markdown(f"**{member[0]}**")
+        st.caption(member[1])
 cols = st.columns(4)
 
 for col, member in zip(cols, members):
